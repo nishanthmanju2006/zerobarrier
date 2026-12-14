@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-hairline: #e2e8f0;
+  --accent-primary: #0369a1;
+  --accent-primary-hover: #075985;
+  --accent-on: #ffffff;
+  --accent-tint: #e0f2fe;
+  --accent-tint-text: #0c4a6e;
+  --focus-ring: #0284c7;
+  --highlight-word-bg: #fde047;
+  --highlight-word-text: #0f172a;
+  --status-ok-bg: #ecfdf5;
+  --status-ok-text: #065f46;
+  --status-ok-border: #a7f3d0;
+  --status-warn-bg: #fffbeb;
+  --status-warn-text: #92400e;
+  --status-warn-border: #fde68a;
+  --status-err-bg: #fef2f2;
+  --status-err-text: #991b1b;
+  --status-err-border: #fecaca;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-dyslexia: "Lexend", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+.dyslexia-paper:not(.dark):not(.hc) {
+  --bg-canvas: #faf6ee;
+  --bg-surface: #fffdf8;
+  --bg-subtle: #f3ecde;
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --border-hairline: #e5dccb;
+}
+
+.dark {
+  --bg-canvas: #0b1120;
+  --bg-surface: #131c31;
+  --bg-subtle: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-hairline: #26334d;
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #7dd3fc;
+  --accent-on: #082f49;
+  --accent-tint: #0c4a6e;
+  --accent-tint-text: #e0f2fe;
+  --focus-ring: #38bdf8;
+  --highlight-word-bg: #facc15;
+  --highlight-word-text: #0f172a;
+  --status-ok-bg: #064e3b;
+  --status-ok-text: #a7f3d0;
+  --status-ok-border: #047857;
+  --status-warn-bg: #78350f;
+  --status-warn-text: #fde68a;
+  --status-warn-border: #b45309;
+  --status-err-bg: #7f1d1d;
+  --status-err-text: #fecaca;
+  --status-err-border: #b91c1c;
+}
+
+.hc {
+  --bg-canvas: #000000;
+  --bg-surface: #0a0a0a;
+  --bg-subtle: #171717;
+  --text-primary: #ffffff;
+  --text-secondary: #e5e5e5;
+  --border-hairline: #ffffff;
+  --accent-primary: #ffff00;
+  --accent-primary-hover: #fde047;
+  --accent-on: #000000;
+  --accent-tint: #1f1f00;
+  --accent-tint-text: #ffff00;
+  --focus-ring: #ffff00;
+  --highlight-word-bg: #ffff00;
+  --highlight-word-text: #000000;
+  --status-ok-bg: #002b11;
+  --status-ok-text: #7fff9c;
+  --status-ok-border: #7fff9c;
+  --status-warn-bg: #2e2000;
+  --status-warn-text: #ffff00;
+  --status-warn-border: #ffff00;
+  --status-err-bg: #360000;
+  --status-err-text: #ff9e9e;
+  --status-err-border: #ff9e9e;
+}
+
+.autism-calm,
+.autism-calm * {
+  transition: none !important;
+  animation: none !important;
+}
+
+.autism-calm:not(.dark):not(.hc) {
+  --accent-primary: #335c67;
+  --accent-primary-hover: #274851;
+  --accent-tint: #e8f0f2;
+  --accent-tint-text: #223d45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-dyslexia {
+  font-family: var(--font-dyslexia);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+*:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* High contrast stronger borders */
+.hc .hc-border {
+  border-width: 2px;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AdaptLearn",
+  "description": "An adaptive learning layer that converts any lesson into an accessible format tailored to each learner's needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
